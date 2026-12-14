@@ -4,7 +4,7 @@ purpose: PDF 논문을 입력받아 대규모 언어 모델로 Beamer 발표자�
 owner: 크리스티앙 (GPU 서버)
 status: 대기
 stage: 명령줄 도구 0.1.0은 2026-01-22 이후 개발이 멈춰 있다. 2026-09-25 테스트 모음 점검에서 415개 통과, 24개 실패, 27개 건너뜀이 나왔고, 유지·확장 방향에 대한 사용자 결정을 기다린다 (기준일 2026-09-25).
-updated: 2026-09-25
+updated: 2026-12-14
 next:
   - "[사용자] 유지·확장 방향 결정"
   - 실패 테스트 24개의 원인을 코드 결함과 오래된 테스트로 나눠 정리
@@ -17,6 +17,7 @@ resources: []
 related:
   - docscalpel
 docs:
+  - OVERVIEW.md
   - README.md
   - docs/CHANGELOG.md
   - docs/QUICKSTART.md
@@ -24,7 +25,7 @@ docs:
 
 # PaperDeck 현황
 
-> 기재 정책: zebehn/mastermind docs/STATUS_POLICY.md (v1.1). 주 담당 크리스티앙 (GPU 서버). 최종 갱신 2026-09-25 (KST).
+> 기재 정책: zebehn/mastermind docs/STATUS_POLICY.md (v1.1). 주 담당 크리스티앙 (GPU 서버). 최종 갱신 2026-12-14 (KST).
 
 ## 요약
 
@@ -81,6 +82,7 @@ PaperDeck은 PDF 논문을 Beamer 발표자료로 바꾸는 Python 명령줄 도
 
 ## 핵심 문서
 
+- [OVERVIEW.md](OVERVIEW.md): 목표 대비 현황 한 쪽 문서
 - [README.md](README.md): 설치, 명령, 설정, 템플릿 설명
 - [docs/CHANGELOG.md](docs/CHANGELOG.md): 변경 이력 (0.1.0 항목까지 기재)
 - [docs/QUICKSTART.md](docs/QUICKSTART.md): 빠른 시작 안내

@@ -2,16 +2,12 @@
 project: paperdeck
 purpose: PDF 논문을 입력받아 대규모 언어 모델로 Beamer 발표자료 LaTeX 코드를 생성하는 명령줄 도구를 만든다.
 owner: 크리스티앙 (GPU 서버)
-status: 대기
-stage: 명령줄 도구 0.1.0은 2026-01-22 이후 개발이 멈춰 있다. 2026-09-25 테스트 모음 점검에서 415개 통과, 24개 실패, 27개 건너뜀이 나왔고, 유지·확장 방향에 대한 사용자 결정을 기다린다 (기준일 2026-09-25).
-updated: 2026-12-14
+status: 종료
+stage: 보관(2026-12-16 사용자 결정). 마지막 개발 2026-01-22
+updated: 2026-12-16
 next:
-  - "[사용자] 유지·확장 방향 결정"
-  - 실패 테스트 24개의 원인을 코드 결함과 오래된 테스트로 나눠 정리
-  - OpenAI API 키, pdflatex, DocScalpel을 갖춘 환경에서 논문 1개 종단 실행을 점검
-  - reportlab을 requirements-dev.txt에 추가
-decisions:
-  - 유지·확장 방향 (계속 개발, 현 상태 유지, 보관 중 선택)
+  - "없음(GitHub 저장소 Archive 설정, 재개하려면 Archive 해제 후 사용자 결정)"
+decisions: []
 blockers: []
 resources: []
 related:
@@ -25,16 +21,18 @@ docs:
 
 # PaperDeck 현황
 
-> 기재 정책: zebehn/mastermind docs/STATUS_POLICY.md (v1.1). 주 담당 크리스티앙 (GPU 서버). 최종 갱신 2026-12-14 (KST).
+> 기재 정책: zebehn/mastermind docs/STATUS_POLICY.md (v1.1). 주 담당 크리스티앙 (GPU 서버). 최종 갱신 2026-12-16 (KST).
 
 ## 요약
 
 PaperDeck은 PDF 논문을 Beamer 발표자료로 바꾸는 Python 명령줄 도구다.
-2026-09-25 점검에서 테스트 466개 중 415개가 통과했고, 유지·확장 방향에 대한 사용자 결정을 기다린다.
-가장 가까운 다음 단계는 방향 결정과 실패 테스트 원인 정리다.
+2026-12-16 사용자 결정으로 저장소를 보관하고 GitHub Archive를 설정했다.
+마지막 개발은 2026-01-22이고, 2026-09-25 점검에서 테스트 466개 중 415개가 통과했으며, 종단 실행은 확인하지 못했다.
+다음 할 일은 없다. 재개하려면 Archive를 해제하고 사용자가 결정한다.
 
 ## 현재 단계
 
+- 2026-12-16 사용자 결정으로 보관했다. GitHub 저장소는 Archive 상태이며 개발을 진행하지 않는다.
 - 버전은 0.1.0이다 (pyproject.toml 기준).
 - 처리 순서는 PDF 본문 추출(PyMuPDF), 그림·표 추출(DocScalpel 명령줄 호출), 언어 모델 호출, Beamer LaTeX 생성, pdflatex 컴파일이다.
 - 명령은 generate, list-prompts, version 세 가지다.
@@ -56,25 +54,20 @@ PaperDeck은 PDF 논문을 Beamer 발표자료로 바꾸는 Python 명령줄 도
 
 ## 최근 진행
 
+- 2026-12-16 사용자 결정으로 보관 종료, GitHub Archive 설정
 - 2026-09-25 README·QUICKSTART·CHANGELOG의 AI 제공자 표기와 테스트 수를 구현·측정값에 맞게 수정
 - 2026-09-25 테스트 모음 점검: 415개 통과, 24개 실패, 27개 건너뜀 (Python 3.11, docscalpel·pdflatex 미설치)
 - 2026-09-25 주 담당을 크리스티앙 (GPU 서버)으로 인계(사용자 지시)
 - 2026-01-22 DocScalpel 명령줄 도구 감지 방식 개선
-- 2026-01-10 문서 파일을 docs/ 폴더로 이동
 
 ## 다음 할 일
 
-- [사용자] 유지·확장 방향 결정
-- 실패 테스트 24개의 원인을 코드 결함과 오래된 테스트로 나눠 정리
-- OpenAI API 키, pdflatex, DocScalpel을 갖춘 환경에서 논문 1개 종단 실행을 점검
-- reportlab을 requirements-dev.txt에 추가
+- 없음(GitHub 저장소 Archive 설정, 재개하려면 Archive 해제 후 사용자 결정)
 
 ## 결정 대기
 
-- 유지·확장 방향 (계속 개발, 현 상태 유지, 보관 중 선택)
-  - 계속 개발: 미구현 제공자 추가와 README 정정을 진행한다.
-  - 현 상태 유지: 필요할 때만 수정한다.
-  - 보관: 저장소를 보관 처리한다.
+- 없음
+- 해결: 유지·확장 방향(계속 개발, 현 상태 유지, 보관)은 2026-12-16 사용자가 보관으로 결정했다.
 
 ## 차단 요인
 
